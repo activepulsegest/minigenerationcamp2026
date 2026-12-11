@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mini Generation Sport Camp · Albatera · Navidad 2026</title>
-<meta name="description" content="Campus multideportivo de Navidad para niños y niñas de 6 a 12 años en Albatera. 22, 23, 28, 29 y 30 de diciembre de 2026, de 9:00 a 13:00 h. Inscripción online, 60 plazas.">
+<meta name="description" content="Campus multideportivo de Navidad para niños y niñas de 3 a 12 años en Albatera. 22, 23, 28, 29 y 30 de diciembre de 2026, de 9:00 a 13:00 h. Inscripción online, 60 plazas.">
 <meta name="theme-color" content="#FFC72C">
 <meta property="og:title" content="Mini Generation Sport Camp · Albatera">
 <meta property="og:description" content="Pequeños deportistas, grandes aventuras. Campus multideportivo de Navidad · 22, 23, 28, 29 y 30 de diciembre · 9:00–13:00 h.">
@@ -12,7 +12,7 @@
 <meta property="og:image" content="img/active-pulse.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23FFC72C' stroke='%23121A6B' stroke-width='4'/%3E%3Cpath d='M32 14l9 7-3 11H26l-3-11z' fill='%23121A6B'/%3E%3C/svg%3E">
 <link rel="preload" href="fonts/anton.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/styles.css?v=3">
 </head>
 <body>
 
@@ -118,7 +118,7 @@
   </div>
   <dl class="scoreboard__facts">
     <div><dt>Horario</dt><dd>9:00 – 13:00 h</dd></div>
-    <div><dt>Edades</dt><dd>6 a 12 años</dd></div>
+    <div><dt>Edades</dt><dd>3 a 12 años</dd></div>
     <div><dt>Jornadas</dt><dd>5 días</dd></div>
     <div><dt>Plazas</dt><dd><span data-libres>60</span> libres</dd></div>
   </dl>
@@ -129,7 +129,7 @@
   <div class="wrap campus__grid">
     <div>
       <h2 class="h2">Cinco mañanas para jugar sin parar</h2>
-      <p class="lead">Un campus de Navidad para niños y niñas de 6 a 12 años: una experiencia activa y divertida que mezcla deporte, amistad, cooperación y el descubrimiento de nuevas habilidades.</p>
+      <p class="lead">Un campus de Navidad para niños y niñas de 3 a 12 años: una experiencia activa y divertida que mezcla deporte, amistad, cooperación y el descubrimiento de nuevas habilidades.</p>
       <p>Trabajamos con una metodología lúdica y participativa, por estaciones y rotaciones adaptadas a cada edad. Aquí lo importante no es ganar: es participar, respetar y cooperar.</p>
       <ul class="values">
         <li style="--c:var(--sol)">Deporte</li>
@@ -168,13 +168,13 @@
       <article class="team" style="--team:var(--cesped)">
         <div class="team__shirt"><svg viewBox="0 0 120 110"><path d="M38 6h44l30 18-12 26-14-7v61H34V43l-14 7L8 24z" fill="var(--team)" stroke="#121A6B" stroke-width="5" stroke-linejoin="round"/><text x="60" y="80" text-anchor="middle" font-family="Anton" font-size="40" fill="#fff">1</text></svg></div>
         <h3>Minis</h3>
-        <p class="team__age">1.º de Primaria</p>
-        <p>Primeros pasos en el deporte, entre juegos y muchas risas.</p>
+        <p class="team__age">Educación Infantil · 3, 4 y 5 años</p>
+        <p>Primeros pasos en el deporte: juegos motrices adaptados a su edad y muchas risas.</p>
       </article>
       <article class="team" style="--team:var(--pista-2)">
         <div class="team__shirt"><svg viewBox="0 0 120 110"><path d="M38 6h44l30 18-12 26-14-7v61H34V43l-14 7L8 24z" fill="var(--team)" stroke="#121A6B" stroke-width="5" stroke-linejoin="round"/><text x="60" y="80" text-anchor="middle" font-family="Anton" font-size="40" fill="#fff">2</text></svg></div>
         <h3>Explorers</h3>
-        <p class="team__age">2.º y 3.º de Primaria</p>
+        <p class="team__age">1.º, 2.º y 3.º de Primaria</p>
         <p>A explorar deportes nuevos y descubrir de qué son capaces.</p>
       </article>
       <article class="team" style="--team:var(--naranja)">
@@ -323,7 +323,7 @@
     <div class="signup__head">
       <div>
         <h2 class="h2">Inscripción</h2>
-        <p class="lead">Rellena el formulario en cuatro pasos. Las plazas se asignan por orden de inscripción.</p>
+        <p class="lead">Para niños y niñas de <strong>3 años ya cumplidos a 12 años</strong>. Rellena el formulario en cuatro pasos; las plazas se asignan por orden de inscripción.</p>
       </div>
       <div class="meter" aria-live="polite">
         <div class="meter__nums"><b data-libres>60</b><span>plazas libres de <span data-total>60</span></span></div>
@@ -344,13 +344,15 @@
         <!-- Paso 1 -->
         <fieldset class="step is-active" data-step="1">
           <legend>Datos del participante</legend>
+          <p class="hint">Edad: de 3 años ya cumplidos a 12 años (nacidos entre el 23/12/2013 y el 31/12/2023).</p>
           <div class="grid2">
             <label>Nombre<input name="nino_nombre" required autocomplete="off"></label>
             <label>Apellidos<input name="nino_apellidos" required autocomplete="off"></label>
-            <label>Fecha de nacimiento<input type="date" name="nino_nacimiento" required min="2013-12-23" max="2020-12-22"><small>De 6 años cumplidos a 12 años.</small></label>
+            <label>Fecha de nacimiento<input type="date" name="nino_nacimiento" required min="2013-12-23" max="2023-12-31"><small>De 3 años ya cumplidos a 12 años (nacidos en 2023 o antes).</small></label>
             <label>Curso escolar 2026/27
               <select name="nino_curso" required>
                 <option value="">Selecciona…</option>
+                <option>Infantil 3 años</option><option>Infantil 4 años</option><option>Infantil 5 años</option>
                 <option>1.º de Primaria</option><option>2.º de Primaria</option><option>3.º de Primaria</option>
                 <option>4.º de Primaria</option><option>5.º de Primaria</option><option>6.º de Primaria</option><option>1.º de ESO</option>
               </select>
@@ -606,6 +608,6 @@
   <form method="dialog"><button class="btn btn--blue btn--sm">Cerrar</button></form>
 </dialog>
 
-<script src="js/main.js" defer></script>
+<script src="js/main.js?v=3" defer></script>
 </body>
 </html>
