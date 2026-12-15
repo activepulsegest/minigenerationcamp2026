@@ -9,8 +9,8 @@
      CONFIGURACIÓN DEL CAMPUS (horario, grupos y rotaciones)
      ===================================================================== */
   const DIAS = [
-    { f: "2026-12-22", d: "Lun", n: 22, tema: "Welcome Day" },
-    { f: "2026-12-23", d: "Mar", n: 23, tema: "Sports Day" },
+    { f: "2026-12-22", d: "Mar", n: 22, tema: "Welcome Day" },
+    { f: "2026-12-23", d: "Mié", n: 23, tema: "Sports Day" },
     { f: "2026-12-28", d: "Lun", n: 28, tema: "Discovery Day" },
     { f: "2026-12-29", d: "Mar", n: 29, tema: "Inclusion Day" },
     { f: "2026-12-30", d: "Mié", n: 30, tema: "Big Final Party" },
